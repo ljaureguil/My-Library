@@ -4,7 +4,18 @@
 function tradC(s,n){var ss="";for(var i=0;i<s.length;i++){ss+=String.fromCharCode(s.charCodeAt(i)-n)};return ss}
 
 
-    function codif(tx) {
+    function codif(tx,pin) {
+        pin=Number(pin);
+       if(pin!=undefined){
+           var s="";
+         for(var i=0;i<tx.length;i++){
+   
+s += String.fromCodePoint(tx.codePointAt(i) + pin);
+//const decodedChar = String.fromCodePoint(encodedTx.codePointAt(i) - shift);
+         }
+           tx=s;
+
+       }
         const originalString = tx;
 
         // 1. Convert string to a UTF-8 byte array
@@ -13,9 +24,21 @@ function tradC(s,n){var ss="";for(var i=0;i<s.length;i++){ss+=String.fromCharCod
 
         // 2. Encode bytes directly to Base64
         const encodedString = bytes.toBase64();
+       
         return encodedString;
     }
-    function decodif(txc) {
+    function decodif(txc,pin) {
+        pin=Number(pin);
+       if(pin!=undefined){
+           var s="";
+         for(var i=0;i<txc.length;i++){
+//s += String.fromCodePoint(tx.codePointAt(i) + pin);
+s+= = String.fromCodePoint(txc.codePointAt(i) - shift);
+         }
+           txc=s;
+
+       }
+        
         const base64String = txc;
 
         // 1. Decode Base64 string back into a byte array
