@@ -5,7 +5,7 @@ function tradC(s,n){var ss="";for(var i=0;i<s.length;i++){ss+=String.fromCharCod
 
 
     function codif(tx,pin) {
-        pin=Number(pin);
+ /*       pin=Number(pin);
        if(pin!=undefined){
            var s="";
          for(var i=0;i<tx.length;i++){
@@ -16,6 +16,7 @@ s += String.fromCodePoint(tx.codePointAt(i) + pin);
            tx=s;
 
        }
+        */
         const originalString = tx;
 
         // 1. Convert string to a UTF-8 byte array
@@ -28,7 +29,7 @@ s += String.fromCodePoint(tx.codePointAt(i) + pin);
         return encodedString;
     }
     function decodif(txc,pin) {
-        pin=Number(pin);
+    /*    pin=Number(pin);
        if(pin!=undefined){
            var s="";
          for(var i=0;i<txc.length;i++){
@@ -38,7 +39,7 @@ s+= String.fromCodePoint(txc.codePointAt(i) - pin);
            txc=s;
 
        }
-        
+        */
         const base64String = txc;
 
         // 1. Decode Base64 string back into a byte array
