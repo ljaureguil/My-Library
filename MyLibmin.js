@@ -33,7 +33,7 @@ s += String.fromCodePoint(tx.codePointAt(i) + pin);
            var s="";
          for(var i=0;i<txc.length;i++){
 //s += String.fromCodePoint(tx.codePointAt(i) + pin);
-s+= = String.fromCodePoint(txc.codePointAt(i) - shift);
+s+= String.fromCodePoint(txc.codePointAt(i) - shift);
          }
            txc=s;
 
